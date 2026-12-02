@@ -36,9 +36,7 @@ config layer), and scaling past one instance asks for the Valkey cache
 driver, because the in-process one is coherent on a single node alone.
 
 > [!WARNING]
-> This project is under active development, so you may encounter bugs.
-> Please review the release notes thoroughly before updating, as breaking
-> changes can occur. Use at your own risk!
+> This project has been discontinued. Its successor is [Saka](https://github.com/riipandi/saka), which is built in Rust.
 
 ## Features
 
